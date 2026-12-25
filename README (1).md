@@ -110,7 +110,6 @@ I'm always interested in connecting with professionals, data enthusiasts, and re
 
 - **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B1t4%2FGftJShK5t4qgoqWNJw%3D%3D)
 - **Portfolio:** [Visit My Portfolio](https://mohdaliportfolio.vercel.app/)
-- **Tableau Public:** [Explore My Dashboards](https://public.tableau.com/app/profile/ansari.mohdali)
 
 ---
 
